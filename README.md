@@ -55,6 +55,7 @@ Automated checks can catch only some accessibility issues. Include keyboard and 
 ## Security
 
 - [HTTP Observatory](https://developer.mozilla.org/en-US/observatory/) — Scan a site for security headers and related configuration issues.
+- [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 - [SSL Labs Server Test](https://www.ssllabs.com/ssltest/) — Review a public server's TLS configuration.
 
 ## SEO and metadata
