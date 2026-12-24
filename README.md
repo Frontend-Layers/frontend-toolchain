@@ -48,6 +48,7 @@ Each entry helps with a specific task. The list favors useful recommendations ov
 - [axe DevTools](https://www.deque.com/axe/devtools/) — Find common accessibility issues with axe-powered browser tooling.
 - [WAVE](https://wave.webaim.org/) — Get visual feedback about accessibility issues on a public page.
 - [A11Y Project Checklist](https://www.a11yproject.com/checklist/) — Use a practical checklist while building and reviewing websites.
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — Check whether translated checkout labels remain readable at 200% text size using built-in examples.
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/) — Read the W3C Web Content Accessibility Guidelines.
 
 Automated checks can catch only some accessibility issues. Include keyboard and assistive technology review in a real audit.
